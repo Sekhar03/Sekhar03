@@ -53,7 +53,7 @@
 
 | Project | Description | Primary Stack |
 | :--- | :--- | :--- |
-| **[Stay-Sphere](https://github.com/Sekhar03/Stay-Sphere)** | No description provided. | HTML/CSS |
+| **[Stay-Sphere](https://github.com/Sekhar03/Stay-Sphere)** | No description provided. | TypeScript |
 | **[mailflare](https://github.com/Sekhar03/mailflare)** | No description provided. | TypeScript |
 | **[iserveu](https://github.com/Sekhar03/iserveu)** | No description provided. | TypeScript |
 | **[chargeback-iserveu](https://github.com/Sekhar03/chargeback-iserveu)** | No description provided. | TypeScript |
