@@ -53,10 +53,10 @@
 
 | Project | Description | Primary Stack |
 | :--- | :--- | :--- |
+| **[nbfc-recon](https://github.com/Sekhar03/nbfc-recon)** | nbfcc | TypeScript |
 | **[Stay-Sphere](https://github.com/Sekhar03/Stay-Sphere)** | No description provided. | TypeScript |
 | **[mailflare](https://github.com/Sekhar03/mailflare)** | No description provided. | TypeScript |
 | **[iserveu](https://github.com/Sekhar03/iserveu)** | No description provided. | TypeScript |
-| **[chargeback-iserveu](https://github.com/Sekhar03/chargeback-iserveu)** | No description provided. | TypeScript |
 | **[I-Card](https://github.com/Sekhar03/I-CARD-SYSTEM)** | Institutional automated identity and gate management system for IGIT Sarang. | Java |
 
 </div>
